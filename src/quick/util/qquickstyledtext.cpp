@@ -711,6 +711,7 @@ void QQuickStyledTextPrivate::parseImageAttributes(const QChar *&ch, const QStri
             image->offset = -std::fmod(imgWidth, spaceWidth) / 2.0;
             imgTags->append(image);
         }
+        nbImages++;
     } else {
         // if we already have a list of img tags for this text
         // we only want to update the positions of these tags.
